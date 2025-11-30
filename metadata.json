@@ -1,0 +1,7 @@
+{
+  "name": "MiraiConnect",
+  "description": "Platform connecting Indonesian talents to Japanese careers with AI-powered learning and trusted LPK marketplace.",
+  "requestFramePermissions": [
+    "microphone"
+  ]
+}
